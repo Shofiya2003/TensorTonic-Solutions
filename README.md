@@ -13,15 +13,16 @@ This repository contains my personal solutions to these problems, automatically 
 <!-- tensortonic:start -->
 # Shofiya's TensorTonic Solutions
 
-Verified machine learning implementations completed on [TensorTonic](https://www.tensortonic.com).
+Verified machine learning implementations completed on [TensorTonic](https://www.tensortonic.com/?utm_source=github&utm_medium=community&utm_campaign=solutions).
 
 <p align="center">
   <img src="https://www.tensortonic.com/api/badge/shofiyabootwala.svg" alt="TensorTonic Verified Solutions" width="100%" />
 </p>
 
-| Problem | Description | Link |
-|---|---|---|
-| Vector Addition | Implement elementwise vector addition in Triton with contiguous program tiles and safe masking for partial tails. | https://www.tensortonic.com/problems/triton-vector-addition |
+| Problem | Description |
+|---|---|
+| [Vector Addition](https://www.tensortonic.com/problems/triton-vector-addition?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement elementwise vector addition in Triton with contiguous program tiles and safe masking for partial tails. |
+| [Attend with a KV Cache](https://www.tensortonic.com/projects/llm-serving-scheduler/serve-kv-cache-attention?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 
-View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/shofiyabootwala)
+View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/shofiyabootwala?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->

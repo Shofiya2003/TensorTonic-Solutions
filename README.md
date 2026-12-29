@@ -23,6 +23,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 |---|---|
 | [Vector Addition](https://www.tensortonic.com/problems/triton-vector-addition?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement elementwise vector addition in Triton with contiguous program tiles and safe masking for partial tails. |
 | [Attend with a KV Cache](https://www.tensortonic.com/projects/llm-serving-scheduler/serve-kv-cache-attention?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
+| [Plan One Continuous Batching Step](https://www.tensortonic.com/projects/llm-serving-scheduler/serve-plan-batch-step?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/shofiyabootwala?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
